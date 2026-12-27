@@ -1,7 +1,11 @@
 {
   ".gitignore": {
-    "bytes": 69,
-    "sha256": "7716d85eccedbe40a4930d472e80e5cd585d28cf5a874572ced49ba9cebee5cb"
+    "bytes": 79,
+    "sha256": "b42881286a0fa5013218ba4e12ecc039a52589f7d97e3a55b87b008871c864d2"
+  },
+  "01-iris-knn-kmeans/build_competition.py": {
+    "bytes": 1361,
+    "sha256": "d682e2b08595090aa20fc6134f6ea62f18815e2381f2e0efd4994af42f7ac6ee"
   },
   "01-iris-knn-kmeans/competition/contract.json": {
     "bytes": 1567,
@@ -63,22 +67,6 @@
     "bytes": 1577,
     "sha256": "690bdf6a93921a5fd16904b08dcb139fe273d2df2e9949977711732233a8679a"
   },
-  "01-iris-knn-kmeans/competition/package/train/public/kmeans.html": {
-    "bytes": 11564,
-    "sha256": "56664e01d31e57c0c7d5e0eb99c7b336bd9b03a64d49ea326acad33e7f49a978"
-  },
-  "01-iris-knn-kmeans/competition/package/train/public/knn.html": {
-    "bytes": 50853,
-    "sha256": "09639ee318b60e42ef839aad909151f62da9574c64a36b99ecea032930d0bb0b"
-  },
-  "01-iris-knn-kmeans/competition/package/train/train.csv": {
-    "bytes": 2991,
-    "sha256": "60a11e018a8dc52ee63b7f3c864e3bac2bc0d617942071000d3babc0c6bea6d5"
-  },
-  "01-iris-knn-kmeans/competition/package/train/validation.csv": {
-    "bytes": 1051,
-    "sha256": "82898a9ffb54b9177fc3835e0b189f086a89acb7b9bee287bcaf4792e8ecd0a0"
-  },
   "01-iris-knn-kmeans/competition/private/refresult.ipynb": {
     "bytes": 1936,
     "sha256": "03ee34451182298a77cb693c5f9477164d22e159e259baffabcdc57007982c7c"
@@ -86,10 +74,6 @@
   "01-iris-knn-kmeans/competition/private/test_metrics.py": {
     "bytes": 6769,
     "sha256": "226517500c71cb4dbb1f449420227fbe4b3c2ba3474b5c55f40fdcf702851aee"
-  },
-  "01-iris-knn-kmeans/competition-upload-v002.zip": {
-    "bytes": 34341,
-    "sha256": "91c73af1445699935a25eb1d1b0e4fb365e540dd75ae5e6598944363f11756be"
   },
   "01-iris-knn-kmeans/environment.json": {
     "bytes": 860,
@@ -144,12 +128,8 @@
     "sha256": "09639ee318b60e42ef839aad909151f62da9574c64a36b99ecea032930d0bb0b"
   },
   "01-iris-knn-kmeans/lesson/README.md": {
-    "bytes": 2189,
-    "sha256": "8a5cdd68dd4704836a95b325335fcbb7e3873bd3d2911221a0100889a5b9cc68"
-  },
-  "01-iris-knn-kmeans/lesson/requirements.txt": {
-    "bytes": 191,
-    "sha256": "6770fd45b47702ca66c47212f254b054acb6280df7d140b3a687cdccb8751c8d"
+    "bytes": 2212,
+    "sha256": "e3c9b52ef4499021c7ff4eeae483403a411ece61cf16b8a8ecb40ec7adaf061f"
   },
   "01-iris-knn-kmeans/lesson/专题01_KNN与KMeans.ipynb": {
     "bytes": 45101,
@@ -168,40 +148,20 @@
     "sha256": "cee2f9b2c19e38aff9aaf707bedf3d1d72c1f0b58fea0ef448b9b32322c51d5f"
   },
   "01-iris-knn-kmeans/README.md": {
-    "bytes": 3495,
-    "sha256": "26dc9540d8a5b02de1834cd35bb4e7685198f98334aa5c7a31d08dccc93a3cdf"
+    "bytes": 4103,
+    "sha256": "76acc15329937901b417c66663592c2114ab13f8e431d3111eda50db43036c0d"
   },
   "01-iris-knn-kmeans/teacher/check_process.py": {
     "bytes": 2592,
     "sha256": "00c771ad18e2faa4f4f71dd9e4ce335a75d191f76b619247fb742ac8633fcd64"
   },
-  "01-iris-knn-kmeans/teacher/label_test.csv": {
-    "bytes": 264,
-    "sha256": "2e4498498761a0f911c26792bb2ddbb1c8efc7c9f88c1347fa8087f407247e99"
-  },
-  "01-iris-knn-kmeans/teacher/label_val.csv": {
-    "bytes": 264,
-    "sha256": "921e2efed7ee4856be438b881e9c10e707243af4f8e663bd22cdecb80bc7863e"
-  },
-  "01-iris-knn-kmeans/teacher/metrics.py": {
-    "bytes": 3003,
-    "sha256": "c3b8a8139d5e37c00f1441095c44d5e2a54b519498db8b54cf763cd837a43ec1"
-  },
   "01-iris-knn-kmeans/teacher/reference.ipynb": {
     "bytes": 5737,
     "sha256": "0bca356a0bb161835e7fa4127b81980367c4cb7e12e123af5fc2771c0e865333"
   },
-  "01-iris-knn-kmeans/teacher/score_classification.py": {
-    "bytes": 2018,
-    "sha256": "7e96df823ad5bacde4ee0331ea36d4b6ca477b89a2919bbc951b88df1654801b"
-  },
   "01-iris-knn-kmeans/teacher/test_labels.csv": {
     "bytes": 509,
     "sha256": "f0d5e15cde586a53e6a6dee30886ed8162294b4fb9a70093cadb483100499f18"
-  },
-  "01-iris-knn-kmeans/teacher/test_metrics.py": {
-    "bytes": 6769,
-    "sha256": "226517500c71cb4dbb1f449420227fbe4b3c2ba3474b5c55f40fdcf702851aee"
   },
   "01-iris-knn-kmeans/verification/baseline_result.json": {
     "bytes": 245,
@@ -214,10 +174,6 @@
   "01-iris-knn-kmeans/verification/reference_result.json": {
     "bytes": 246,
     "sha256": "9e3b4feb62b0e7cc184e5c622f5750400576c3ab1be802a2c7ff2ec8f82f7e74"
-  },
-  "01-iris-knn-kmeans/verification/reference_score.json": {
-    "bytes": 57,
-    "sha256": "89d085578cf24c894699726db0415f98cda49292a04d8e1694801f592fd1cf86"
   },
   "01-iris-knn-kmeans/verification/student_result.json": {
     "bytes": 259,
@@ -264,7 +220,7 @@
     "sha256": "704f7f51cc31ffa84eb1cd5d5effe2a583d67ba81d08b92ba20ef0bc9e9f9c58"
   },
   "README.md": {
-    "bytes": 843,
-    "sha256": "787ae9538207f8df6966e4676c05ea109e1e5a16278fa330ef07a3e6f0e5f077"
+    "bytes": 935,
+    "sha256": "440b1d507ae1ae70514a10bf877a326ca9acd87bdb42b3b516eff45d1bdb2357"
   }
 }

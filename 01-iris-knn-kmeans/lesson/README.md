@@ -9,7 +9,7 @@
 
 如果Notebook里的互动显示为空，可先打开 `public/knn.html` 与 `public/kmeans.html`。请向教师反馈内嵌显示问题；平台内嵌支持仍需真实学生端验证。
 
-运行依赖由教学环境提前准备：Python 3.10或更新版本，以及numpy、pandas、matplotlib、scikit-learn、IPython、ipykernel。学生无需在课上安装软件。`requirements.txt`供教师配置环境使用，放入题包不代表平台会自动安装。
+运行依赖由教学环境提前准备：Python 3.10或更新版本，以及numpy、pandas、matplotlib、scikit-learn、IPython、ipykernel。学生无需在课上安装软件。`../competition/package/requirements.txt`供教师配置环境使用，放入题包不代表平台会自动安装。
 
 表格文件只使用厘米为单位的四项测量。`sample_id`只用于对应结果；测试花名不在本包。`sample_submission.csv`的全setosa只是格式占位，不能当作答案。
 

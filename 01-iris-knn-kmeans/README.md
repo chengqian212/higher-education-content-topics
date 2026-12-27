@@ -1,40 +1,58 @@
 # 专题01：鸢尾花分类与聚类：KNN 和 KMeans 入门
 
-## 资源与使用方式
+本目录保留一份源码；平台要求的重复目录在打包时生成，不提交生成ZIP。
 
-| 路径 | 用途与可见性 |
+| 唯一来源 | 用途 |
 |---|---|
-| lesson/专题01_KNN与KMeans.ipynb | 完整学习Notebook；代码工作目录为lesson，使用data和public相对路径 |
-| lesson/baseline.ipynb | 学生本地可运行基线，输出到outputs/baseline |
-| lesson/打开即读.html | 阅读版讲义；3张图片已嵌入；2个互动通过public下的HTML加载，需保留目录结构 |
-| lesson/data、lesson/public | 公开数据、互动与参考图，随课件一起导入 |
-| competition/package/baseline.ipynb | 平台作者版Baseline，须在平台导入阶段适配训练挂载路径 |
-| competition/package/train | 公开训练与验证信息；供Baseline参考 |
-| competition/package/test | 隐藏测试输入：挂载为DATA_PATH；val.csv/test.csv对应A/B测试部分，不是公开验证集 |
-| competition/package/metrics | 隐藏评分程序和标签：挂载为ANSWER_PATH；勿给学生 |
-| competition/private/refresult.ipynb | 平台教师参考；仅教师可见，TRAIN_PATH/DATA_PATH为作者本地复核入口 |
-| competition/private/test_metrics.py | 评分器正反例测试；仅教师可见 |
-| teacher/reference.ipynb | 完整本地参考，工作目录为lesson，输出到outputs/reference |
-| teacher/check_process.py | KMeans过程练习的独立核对程序；不混入分类榜单 |
-| environment.json | 目标镜像、依赖实测版本与路径适配约定 |
-| verification | 可复核实测摘要和逐折分数，不含会话及原始排障日志 |
-| competition-upload-v002.zip | 平台作者输入ZIP：内部即baseline、train、test、metrics、题面与依赖；包含隐藏标签，仅供教师导入 |
+| lesson/专题01_KNN与KMeans.ipynb | 完整学习Notebook，从lesson目录运行 |
+| lesson/baseline.ipynb | 学生基线，从lesson运行，输出到outputs/baseline |
+| lesson/打开即读.html | 阅读版，需保留public目录以加载两项互动 |
+| lesson/data | 公开学习数据；train.csv与validation.csv也用于构建平台训练包 |
+| lesson/public | 唯一的互动HTML和图片目录；构建时复制到平台train/public |
+| competition/package/baseline.ipynb | 平台路径适配版基线，与本地学习基线用途不同，并非重复副本 |
+| competition/package/problem.md、problem_en.md | 中英文题面 |
+| competition/package/requirements.txt | 唯一依赖清单 |
+| competition/package/test | 平台A/B输入及格式示例，挂载为DATA_PATH |
+| competition/package/metrics | 唯一评分源码与A/B标签，挂载为ANSWER_PATH |
+| competition/package/train/data_dictionary.* | 平台数据字典 |
+| competition/private/refresult.ipynb | 平台作者版参考，读取TRAIN_PATH/DATA_PATH |
+| competition/private/test_metrics.py | 唯一评分器测试程序 |
+| teacher/reference.ipynb | 本地完整教学参考，从lesson运行；与平台参考的路径和交叉验证功能不同 |
+| teacher/check_process.py、test_labels.csv | 独立过程核对程序及本地30条总预测核对标签 |
+| verification | 实测摘要和逐折分数；student_score.json亦为相同成绩的本地参考结果 |
+| environment.json、competition/contract.json | 镜像配置与输出约定 |
 
-## 建议接入顺序
+## 生成可上传的完整平台ZIP
 
-1. 先用lesson目录查看完整学习体验，保持data/public与Notebook的相对路径；Notebook内嵌HTML是否受平台限制仍需实际页面验证。
-2. 用competition-upload-v002.zip及competition/private、contract.json交给官方建赛流程；公开train，隐藏test和metrics。不要把整套教师资源作为学生附件。
-3. 配置environment.json指定的镜像和实际数据挂载路径。TRAIN_PATH是作者环境约定，并非承诺平台自动注入；Baseline与参考都须按官方导入流程适配。
-4. 在目标镜像上重新执行v002参考与评分器，确认产物收集和分数。该仓库只备料，不代表已经导入或上架。
+```shell
+python build_competition.py
+```
 
-## 提交与评测
+生成`dist/competition-upload-v002.zip`，内部包含完整的baseline、train、test、metrics、题面和依赖。脚本把lesson中的唯一数据和互动复制到临时目录再打包，源目录中不保留第二份。dist是生成物，已被Git忽略。不要直接把去重后的competition/package模板当作完整平台包。
 
-学生赛事入口提交Notebook，由平台执行产生submission.zip。ZIP内部只允许submission_val.csv与submission_test.csv，两者表头均为sample_id,prediction；分别对应测试A/B各15条。lesson本地还保留30条总预测、配置、交叉验证对照和KMeans过程记录。
+公开学习数据与测试输入只保留各自用途所需文件；A/B拆分文件和30条本地总表虽然相关，但格式及运行入口不同，不是可直接互换的重复文件。
 
-分类基线固定标准化＋K=5，数据和基线没有削弱。参考为训练标签指导的一维LDA组合＋K=5。本地真实内核：基线28/30，主Notebook与参考30/30，平台目录参考本地A/B均1.0。
+## 接入步骤
 
-500轮内部重复对照平均94.58%→96.34%，369胜75平56负。自设严格稳定性门槛未完全通过，不能标为全项验收通过。数据重复使用且旧测试已用于历史验收，不是全新盲测；详见verification。
+1. 使用lesson查看学习体验。数据和互动保持相对路径；Notebook内嵌HTML的平台兼容性仍需页面验证。
+2. 运行构建脚本。将生成ZIP、competition/private及contract.json交给官方建赛流程，按角色配置train、test与metrics。生成ZIP是教师作者输入，不是给学生的附件。
+3. 按environment.json配置镜像；TRAIN_PATH是作者本地复核约定，导入时应适配真实训练挂载路径，并非平台自动注入保证。
+4. 重新进行v002远端验收。本仓库操作不等于导入奇点课堂，也不发布竞赛。
 
-## 当前平台状态边界
+评分器测试示例（在本目录运行）：
 
-原v001镜像验收通过、竞赛已创建且未上架；本目录是本地v002备料，未上传奇点课堂、未远端验证。不要把v001远端通过当作v002通过，也不要自动发布。
+```shell
+python competition/private/test_metrics.py --answer-path competition/package/metrics --report dist/metrics-test-report.json
+```
+
+## 提交契约与验证边界
+
+平台执行学生Notebook并收集submission.zip；内部只允许submission_val.csv、submission_test.csv，表头sample_id,prediction，对应测试A/B各15条。test/val.csv不是公开验证集。
+
+基线未削弱：标准化＋K=5，测试28/30；参考是训练标签指导的一维LDA组合＋K=5，测试30/30。500轮平均94.58%→96.34%，369胜75平56负。严格稳定性门槛未全过，不标记全项通过；旧测试也不是新盲测。
+
+v001镜像验收与当前v002本地实测分别记录；v002未远端验收、未上架。
+
+## 公开范围
+
+本仓库按所有者要求公开，包含教师参考、评分脚本和答案标签；历史提交亦可能含完整作者包。它适合内容共享与复现，不再作为隐藏答案的保密存储。实际组织课程评测时，学生分发仅取lesson，评分答案按平台隐藏角色配置。
