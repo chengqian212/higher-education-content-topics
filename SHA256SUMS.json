@@ -128,12 +128,12 @@
     "sha256": "09639ee318b60e42ef839aad909151f62da9574c64a36b99ecea032930d0bb0b"
   },
   "01-iris-knn-kmeans/lesson/README.md": {
-    "bytes": 2212,
-    "sha256": "e3c9b52ef4499021c7ff4eeae483403a411ece61cf16b8a8ecb40ec7adaf061f"
+    "bytes": 2608,
+    "sha256": "7dbb48830450dd29ea5817c1ada0d3854db73519ec80c91af7d04608307d730c"
   },
   "01-iris-knn-kmeans/lesson/专题01_KNN与KMeans.ipynb": {
-    "bytes": 45101,
-    "sha256": "022a089c9eec63916778bd6a4dc8d8168596487180b888f18a67747938fed0fe"
+    "bytes": 47252,
+    "sha256": "1e98731c3971b9d1b5b1e405110ec1e384b30ca4d24c1507bcd1bce4069800d5"
   },
   "01-iris-knn-kmeans/lesson/打开即读.html": {
     "bytes": 189988,
@@ -170,6 +170,10 @@
   "01-iris-knn-kmeans/verification/baseline_score.json": {
     "bytes": 72,
     "sha256": "1c568a08d8adc88f71e27cb205a37f2f2b1fee6a865bc37f565c5d1312794dc9"
+  },
+  "01-iris-knn-kmeans/verification/notebook_github_assets.json": {
+    "bytes": 793,
+    "sha256": "a5fe484f167b59c8abd1c518faf40a80b4a4430cf192eed7a3e82ba3fe6e3862"
   },
   "01-iris-knn-kmeans/verification/reference_result.json": {
     "bytes": 246,

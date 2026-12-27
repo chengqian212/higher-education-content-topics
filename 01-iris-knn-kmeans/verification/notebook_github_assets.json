@@ -1,0 +1,37 @@
+{
+  "assets": [
+    {
+      "asset": "knn.html",
+      "status": 200,
+      "bytes": 50853,
+      "local_hash_matches": true
+    },
+    {
+      "asset": "kmeans.html",
+      "status": 200,
+      "bytes": 11564,
+      "local_hash_matches": true
+    },
+    {
+      "asset": "figures/training.png",
+      "status": 200,
+      "bytes": 31213,
+      "local_hash_matches": true
+    },
+    {
+      "asset": "figures/toy_iterations.png",
+      "status": 200,
+      "bytes": 29378,
+      "local_hash_matches": true
+    },
+    {
+      "asset": "figures/clustering.png",
+      "status": 200,
+      "bytes": 49172,
+      "local_hash_matches": true
+    }
+  ],
+  "notebook_html_cells_executed": 2,
+  "iframe_output_generated": true,
+  "browser_frontend_verified": false
+}
