@@ -1,0 +1,270 @@
+{
+  ".gitignore": {
+    "bytes": 69,
+    "sha256": "7716d85eccedbe40a4930d472e80e5cd585d28cf5a874572ced49ba9cebee5cb"
+  },
+  "01-iris-knn-kmeans/competition/contract.json": {
+    "bytes": 1567,
+    "sha256": "43c3981aa120ee33c23c2acfb4849a9e431ccd0cae05c422a95ac1eab30e7548"
+  },
+  "01-iris-knn-kmeans/competition/package/baseline.ipynb": {
+    "bytes": 2276,
+    "sha256": "0b816bfa25bcef6476f6fafadf401bc4aef7d719482a5f2158b6199028e26b92"
+  },
+  "01-iris-knn-kmeans/competition/package/metrics/label_test.csv": {
+    "bytes": 264,
+    "sha256": "2e4498498761a0f911c26792bb2ddbb1c8efc7c9f88c1347fa8087f407247e99"
+  },
+  "01-iris-knn-kmeans/competition/package/metrics/label_val.csv": {
+    "bytes": 264,
+    "sha256": "921e2efed7ee4856be438b881e9c10e707243af4f8e663bd22cdecb80bc7863e"
+  },
+  "01-iris-knn-kmeans/competition/package/metrics/metrics.py": {
+    "bytes": 3003,
+    "sha256": "c3b8a8139d5e37c00f1441095c44d5e2a54b519498db8b54cf763cd837a43ec1"
+  },
+  "01-iris-knn-kmeans/competition/package/metrics/score_classification.py": {
+    "bytes": 2018,
+    "sha256": "7e96df823ad5bacde4ee0331ea36d4b6ca477b89a2919bbc951b88df1654801b"
+  },
+  "01-iris-knn-kmeans/competition/package/problem.md": {
+    "bytes": 2924,
+    "sha256": "7ce37312e01fb23506a59726c59f448a5174f30a5f29e36b26ecdcd4bbe31310"
+  },
+  "01-iris-knn-kmeans/competition/package/problem_en.md": {
+    "bytes": 3643,
+    "sha256": "d9be7f7cb25fd9b1a7bef94670fd949d5a063aeed743940c624c03c232bf5ebc"
+  },
+  "01-iris-knn-kmeans/competition/package/requirements.txt": {
+    "bytes": 191,
+    "sha256": "6770fd45b47702ca66c47212f254b054acb6280df7d140b3a687cdccb8751c8d"
+  },
+  "01-iris-knn-kmeans/competition/package/test/submission_test_example.csv": {
+    "bytes": 232,
+    "sha256": "15cbebfccfc893522bb43d3262c843bf32497b72024d8eb6fc424b28ba77198a"
+  },
+  "01-iris-knn-kmeans/competition/package/test/submission_val_example.csv": {
+    "bytes": 232,
+    "sha256": "1e35d8f55118da4b31a33882d7e98f8013683e00ab22036bc8c29ab562b073d3"
+  },
+  "01-iris-knn-kmeans/competition/package/test/test.csv": {
+    "bytes": 418,
+    "sha256": "f3c2e09d2ba2563a26aef0cb5c9295d419a3a96ad33447544039c6732cd01f0a"
+  },
+  "01-iris-knn-kmeans/competition/package/test/val.csv": {
+    "bytes": 418,
+    "sha256": "c3d537a70f4eb54e662dce915e0560f35f067678d497f13b2eba8733afdc0635"
+  },
+  "01-iris-knn-kmeans/competition/package/train/data_dictionary.json": {
+    "bytes": 2945,
+    "sha256": "d37767e3aeb69a8624177eb98c7589e4c3fa50b7ddd45a3eb81a0faecf9a59c8"
+  },
+  "01-iris-knn-kmeans/competition/package/train/data_dictionary.md": {
+    "bytes": 1577,
+    "sha256": "690bdf6a93921a5fd16904b08dcb139fe273d2df2e9949977711732233a8679a"
+  },
+  "01-iris-knn-kmeans/competition/package/train/public/kmeans.html": {
+    "bytes": 11564,
+    "sha256": "56664e01d31e57c0c7d5e0eb99c7b336bd9b03a64d49ea326acad33e7f49a978"
+  },
+  "01-iris-knn-kmeans/competition/package/train/public/knn.html": {
+    "bytes": 50853,
+    "sha256": "09639ee318b60e42ef839aad909151f62da9574c64a36b99ecea032930d0bb0b"
+  },
+  "01-iris-knn-kmeans/competition/package/train/train.csv": {
+    "bytes": 2991,
+    "sha256": "60a11e018a8dc52ee63b7f3c864e3bac2bc0d617942071000d3babc0c6bea6d5"
+  },
+  "01-iris-knn-kmeans/competition/package/train/validation.csv": {
+    "bytes": 1051,
+    "sha256": "82898a9ffb54b9177fc3835e0b189f086a89acb7b9bee287bcaf4792e8ecd0a0"
+  },
+  "01-iris-knn-kmeans/competition/private/refresult.ipynb": {
+    "bytes": 1936,
+    "sha256": "03ee34451182298a77cb693c5f9477164d22e159e259baffabcdc57007982c7c"
+  },
+  "01-iris-knn-kmeans/competition/private/test_metrics.py": {
+    "bytes": 6769,
+    "sha256": "226517500c71cb4dbb1f449420227fbe4b3c2ba3474b5c55f40fdcf702851aee"
+  },
+  "01-iris-knn-kmeans/competition-upload-v002.zip": {
+    "bytes": 34341,
+    "sha256": "91c73af1445699935a25eb1d1b0e4fb365e540dd75ae5e6598944363f11756be"
+  },
+  "01-iris-knn-kmeans/environment.json": {
+    "bytes": 860,
+    "sha256": "e2e317607232f70adc59dac4ab1b0f5122276b0682bc262ea54790279e76fbf7"
+  },
+  "01-iris-knn-kmeans/lesson/baseline.ipynb": {
+    "bytes": 4376,
+    "sha256": "07fecff0c99e02ddbf4840975ed488ec37ffaf5b240bd9eade614e7140dd0efc"
+  },
+  "01-iris-knn-kmeans/lesson/data/assessment_splits.csv": {
+    "bytes": 287,
+    "sha256": "f380ee1aa9391760ca48b159b58beee32a19115d0d2366463e538fc94453bea9"
+  },
+  "01-iris-knn-kmeans/lesson/data/iris_features.csv": {
+    "bytes": 3523,
+    "sha256": "674eeacf08f6393bf43a49e44809c1723a15a09f3ac5289c2436cbee3093323d"
+  },
+  "01-iris-knn-kmeans/lesson/data/sample_submission.csv": {
+    "bytes": 442,
+    "sha256": "69e3d0c2931417c61ec12683eed5c2d8fab282680f5a590014ea249615b26a7d"
+  },
+  "01-iris-knn-kmeans/lesson/data/test_features.csv": {
+    "bytes": 763,
+    "sha256": "cb0db961ff2a4588dfeb8239f67330141f159f9635217e7aa9679609f5ced4e6"
+  },
+  "01-iris-knn-kmeans/lesson/data/train.csv": {
+    "bytes": 2991,
+    "sha256": "60a11e018a8dc52ee63b7f3c864e3bac2bc0d617942071000d3babc0c6bea6d5"
+  },
+  "01-iris-knn-kmeans/lesson/data/validation.csv": {
+    "bytes": 1051,
+    "sha256": "82898a9ffb54b9177fc3835e0b189f086a89acb7b9bee287bcaf4792e8ecd0a0"
+  },
+  "01-iris-knn-kmeans/lesson/public/figures/clustering.png": {
+    "bytes": 49172,
+    "sha256": "2873a0a8cae7c41b6adc6ab54d94f1ffc73c289d7c75a1ac464c2e6653efb619"
+  },
+  "01-iris-knn-kmeans/lesson/public/figures/toy_iterations.png": {
+    "bytes": 29378,
+    "sha256": "0f840cff86b21052244333addb1db0cbcd7797b171eaae9bf2cf0a8ed9548a74"
+  },
+  "01-iris-knn-kmeans/lesson/public/figures/training.png": {
+    "bytes": 31213,
+    "sha256": "ecaaad93bd538e779fbe04f9195b5a627a14e53d9883de7198ee028f28c2bd01"
+  },
+  "01-iris-knn-kmeans/lesson/public/kmeans.html": {
+    "bytes": 11564,
+    "sha256": "56664e01d31e57c0c7d5e0eb99c7b336bd9b03a64d49ea326acad33e7f49a978"
+  },
+  "01-iris-knn-kmeans/lesson/public/knn.html": {
+    "bytes": 50853,
+    "sha256": "09639ee318b60e42ef839aad909151f62da9574c64a36b99ecea032930d0bb0b"
+  },
+  "01-iris-knn-kmeans/lesson/README.md": {
+    "bytes": 2189,
+    "sha256": "8a5cdd68dd4704836a95b325335fcbb7e3873bd3d2911221a0100889a5b9cc68"
+  },
+  "01-iris-knn-kmeans/lesson/requirements.txt": {
+    "bytes": 191,
+    "sha256": "6770fd45b47702ca66c47212f254b054acb6280df7d140b3a687cdccb8751c8d"
+  },
+  "01-iris-knn-kmeans/lesson/专题01_KNN与KMeans.ipynb": {
+    "bytes": 45101,
+    "sha256": "022a089c9eec63916778bd6a4dc8d8168596487180b888f18a67747938fed0fe"
+  },
+  "01-iris-knn-kmeans/lesson/打开即读.html": {
+    "bytes": 189988,
+    "sha256": "f8e122f6569049bb3c6f751fec75097580c9c198d1eb4b8d6539a50913344fd1"
+  },
+  "01-iris-knn-kmeans/lesson/数据与来源.md": {
+    "bytes": 2415,
+    "sha256": "f6ce00da58dd16fba20d45e93e7e488ee9d0194aa3425e0add26da8abb70f645"
+  },
+  "01-iris-knn-kmeans/lesson/阅读讲义.md": {
+    "bytes": 22584,
+    "sha256": "cee2f9b2c19e38aff9aaf707bedf3d1d72c1f0b58fea0ef448b9b32322c51d5f"
+  },
+  "01-iris-knn-kmeans/README.md": {
+    "bytes": 3495,
+    "sha256": "26dc9540d8a5b02de1834cd35bb4e7685198f98334aa5c7a31d08dccc93a3cdf"
+  },
+  "01-iris-knn-kmeans/teacher/check_process.py": {
+    "bytes": 2592,
+    "sha256": "00c771ad18e2faa4f4f71dd9e4ce335a75d191f76b619247fb742ac8633fcd64"
+  },
+  "01-iris-knn-kmeans/teacher/label_test.csv": {
+    "bytes": 264,
+    "sha256": "2e4498498761a0f911c26792bb2ddbb1c8efc7c9f88c1347fa8087f407247e99"
+  },
+  "01-iris-knn-kmeans/teacher/label_val.csv": {
+    "bytes": 264,
+    "sha256": "921e2efed7ee4856be438b881e9c10e707243af4f8e663bd22cdecb80bc7863e"
+  },
+  "01-iris-knn-kmeans/teacher/metrics.py": {
+    "bytes": 3003,
+    "sha256": "c3b8a8139d5e37c00f1441095c44d5e2a54b519498db8b54cf763cd837a43ec1"
+  },
+  "01-iris-knn-kmeans/teacher/reference.ipynb": {
+    "bytes": 5737,
+    "sha256": "0bca356a0bb161835e7fa4127b81980367c4cb7e12e123af5fc2771c0e865333"
+  },
+  "01-iris-knn-kmeans/teacher/score_classification.py": {
+    "bytes": 2018,
+    "sha256": "7e96df823ad5bacde4ee0331ea36d4b6ca477b89a2919bbc951b88df1654801b"
+  },
+  "01-iris-knn-kmeans/teacher/test_labels.csv": {
+    "bytes": 509,
+    "sha256": "f0d5e15cde586a53e6a6dee30886ed8162294b4fb9a70093cadb483100499f18"
+  },
+  "01-iris-knn-kmeans/teacher/test_metrics.py": {
+    "bytes": 6769,
+    "sha256": "226517500c71cb4dbb1f449420227fbe4b3c2ba3474b5c55f40fdcf702851aee"
+  },
+  "01-iris-knn-kmeans/verification/baseline_result.json": {
+    "bytes": 245,
+    "sha256": "0d8540236bb52080e3d05923033d371a9ba2ca49300fe3d301ebe0db7ed59913"
+  },
+  "01-iris-knn-kmeans/verification/baseline_score.json": {
+    "bytes": 72,
+    "sha256": "1c568a08d8adc88f71e27cb205a37f2f2b1fee6a865bc37f565c5d1312794dc9"
+  },
+  "01-iris-knn-kmeans/verification/reference_result.json": {
+    "bytes": 246,
+    "sha256": "9e3b4feb62b0e7cc184e5c622f5750400576c3ab1be802a2c7ff2ec8f82f7e74"
+  },
+  "01-iris-knn-kmeans/verification/reference_score.json": {
+    "bytes": 57,
+    "sha256": "89d085578cf24c894699726db0415f98cda49292a04d8e1694801f592fd1cf86"
+  },
+  "01-iris-knn-kmeans/verification/student_result.json": {
+    "bytes": 259,
+    "sha256": "6e6c1e8ebf10832d744fca3b2052bede96af34575d68e396efed877713a8ad0c"
+  },
+  "01-iris-knn-kmeans/verification/student_score.json": {
+    "bytes": 57,
+    "sha256": "89d085578cf24c894699726db0415f98cda49292a04d8e1694801f592fd1cf86"
+  },
+  "01-iris-knn-kmeans/verification/v002平台目录本地评分.json": {
+    "bytes": 44,
+    "sha256": "35f95a19be86e4563215df840d2c57794877afa1e5d7824dde095a5e4c6d55eb"
+  },
+  "01-iris-knn-kmeans/verification/v002最终核对.json": {
+    "bytes": 286,
+    "sha256": "b2cf9009b1a5ac6d888b9ae518e9dc49b0429c13b8841caad6c85fdf3021ef04"
+  },
+  "01-iris-knn-kmeans/verification/基线与改进标准核对.md": {
+    "bytes": 2796,
+    "sha256": "2246bf14e73b40b48352d679e152e030da674f36179031967c2724f9742f431a"
+  },
+  "01-iris-knn-kmeans/verification/改进方案实测.json": {
+    "bytes": 377,
+    "sha256": "fae3ed249ef0650ba7c033b91afbf7044838d0584ffda94753943e2f6b571f8e"
+  },
+  "01-iris-knn-kmeans/verification/改进方案锁定.json": {
+    "bytes": 821,
+    "sha256": "01f2fbb3488de2dac834db3e4b47070b6ece94304dd21785d29d9f5a48df535c"
+  },
+  "01-iris-knn-kmeans/verification/改进确认逐折.csv": {
+    "bytes": 3753,
+    "sha256": "72318d7d063f7955a690470ef11691e30aefe3bdc89b714174dbffa68eac04f2"
+  },
+  "01-iris-knn-kmeans/verification/稳定性扩展汇总.json": {
+    "bytes": 1391,
+    "sha256": "e083eda4354f55cc42d1aa5789b36ba8513ee0213047b91dd765e621fb17a855"
+  },
+  "01-iris-knn-kmeans/verification/稳定性扩展计划.json": {
+    "bytes": 343,
+    "sha256": "accc8ba071b400509a29df2f5e61863798dbd854494530f8cc6a72fbf3c0641c"
+  },
+  "01-iris-knn-kmeans/verification/稳定性扩展逐折.csv": {
+    "bytes": 52336,
+    "sha256": "704f7f51cc31ffa84eb1cd5d5effe2a583d67ba81d08b92ba20ef0bc9e9f9c58"
+  },
+  "README.md": {
+    "bytes": 843,
+    "sha256": "787ae9538207f8df6966e4676c05ea109e1e5a16278fa330ef07a3e6f0e5f077"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "image_id": 37070,
+  "image_name": "ioai:3.6",
+  "image": "registry.dp.tech/dptech/dp/native/prod-15166/ioai:3.6",
+  "project_id": 4852569,
+  "runtime_machine": "c4_m8_cpu",
+  "runtime_sku": 240,
+  "grading_machine": "c2_m4_cpu",
+  "grading_sku": 219,
+  "limit_minutes": 20,
+  "data_environment": "DATA_PATH",
+  "answer_environment": "ANSWER_PATH",
+  "train_path": "TRAIN_PATH is for local author verification; replace/adapt with actual mounted training path during platform import",
+  "image_verified_for": "v001",
+  "v002_remote_verified": false,
+  "published": false,
+  "v001_remote_versions": {
+    "python": "3.12.9",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.6.1"
+  },
+  "v002_local_versions": {
+    "python": "3.10",
+    "numpy": "2.1.2",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.7.2"
+  }
+}

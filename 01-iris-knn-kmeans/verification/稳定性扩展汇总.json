@@ -1,0 +1,58 @@
+{
+  "repeats": 500,
+  "baseline_accuracy": 0.9458222222222221,
+  "improved_accuracy": 0.9633555555555555,
+  "gain_pp": 1.7533333333333334,
+  "wins": 369,
+  "ties": 75,
+  "losses": 56,
+  "by_seed": [
+    {
+      "seed": 20261230,
+      "baseline_accuracy": 0.946,
+      "improved_accuracy": 0.9638888888888889,
+      "gain_pp": 1.7888888888888892,
+      "wins": 77,
+      "ties": 8,
+      "losses": 15
+    },
+    {
+      "seed": 20261231,
+      "baseline_accuracy": 0.9473333333333334,
+      "improved_accuracy": 0.9618888888888888,
+      "gain_pp": 1.4555555555555555,
+      "wins": 71,
+      "ties": 18,
+      "losses": 11
+    },
+    {
+      "seed": 20261232,
+      "baseline_accuracy": 0.946,
+      "improved_accuracy": 0.9631111111111111,
+      "gain_pp": 1.7111111111111112,
+      "wins": 71,
+      "ties": 17,
+      "losses": 12
+    },
+    {
+      "seed": 20261233,
+      "baseline_accuracy": 0.9446666666666667,
+      "improved_accuracy": 0.9637777777777777,
+      "gain_pp": 1.911111111111111,
+      "wins": 76,
+      "ties": 15,
+      "losses": 9
+    },
+    {
+      "seed": 20261234,
+      "baseline_accuracy": 0.9451111111111111,
+      "improved_accuracy": 0.964111111111111,
+      "gain_pp": 1.9,
+      "wins": 74,
+      "ties": 17,
+      "losses": 9
+    }
+  ],
+  "independent_datasets": false,
+  "test_reevaluated": false
+}

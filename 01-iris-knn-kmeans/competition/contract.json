@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "slug": "iris-knn-kmeans",
+  "version": "v002",
+  "submission_files": [
+    "submission_val.csv",
+    "submission_test.csv"
+  ],
+  "prediction_columns": {
+    "submission_val.csv": [
+      "prediction"
+    ],
+    "submission_test.csv": [
+      "prediction"
+    ]
+  },
+  "runtime": {
+    "base_image": "registry.dp.tech/dptech/dp/native/prod-15166/ioai:3.6",
+    "selected_image": "registry.dp.tech/dptech/dp/native/prod-15166/ioai:3.6",
+    "require_target_image": true
+  },
+  "data_files": [
+    {
+      "path": "metrics/label_test.csv",
+      "role": "labels",
+      "split": "private_b"
+    },
+    {
+      "path": "metrics/label_val.csv",
+      "role": "labels",
+      "split": "public_a"
+    },
+    {
+      "path": "test/submission_test_example.csv",
+      "role": "auxiliary"
+    },
+    {
+      "path": "test/submission_val_example.csv",
+      "role": "auxiliary"
+    },
+    {
+      "path": "test/test.csv",
+      "role": "samples",
+      "split": "private_b",
+      "sample_key": [
+        "sample_id"
+      ]
+    },
+    {
+      "path": "test/val.csv",
+      "role": "samples",
+      "split": "public_a",
+      "sample_key": [
+        "sample_id"
+      ]
+    },
+    {
+      "path": "train/train.csv",
+      "role": "samples",
+      "split": "train",
+      "sample_key": [
+        "sample_id"
+      ]
+    },
+    {
+      "path": "train/validation.csv",
+      "role": "samples",
+      "split": "train",
+      "sample_key": [
+        "sample_id"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "source": "03_学生学习包\\baseline.ipynb",
+  "verification_level": "local_jupyter_kernel",
+  "runtime_seconds": 22.046,
+  "code_cells_executed": 2,
+  "errors": [],
+  "platform_verified": false,
+  "target_image_verified": false
+}

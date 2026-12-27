@@ -1,0 +1,7 @@
+# 本机验收版本。平台必须提前准备依赖，不能假定上传器自动安装。
+numpy==2.1.2
+pandas==2.3.3
+matplotlib==3.9.2
+scikit-learn==1.7.2
+IPython==8.39.0
+ipykernel==7.3.0

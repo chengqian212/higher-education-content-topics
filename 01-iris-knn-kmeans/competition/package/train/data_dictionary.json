@@ -1,0 +1,146 @@
+{
+  "schema_version": 1,
+  "files": [
+    {
+      "path": "metrics/label_test.csv",
+      "role": "labels",
+      "split": "private_b",
+      "sample_key": [],
+      "encoding": "utf-8-sig",
+      "delimiter": ",",
+      "columns": [
+        "sample_id",
+        "species"
+      ],
+      "rows": 15,
+      "samples": 0
+    },
+    {
+      "path": "metrics/label_val.csv",
+      "role": "labels",
+      "split": "public_a",
+      "sample_key": [],
+      "encoding": "utf-8-sig",
+      "delimiter": ",",
+      "columns": [
+        "sample_id",
+        "species"
+      ],
+      "rows": 15,
+      "samples": 0
+    },
+    {
+      "path": "test/submission_test_example.csv",
+      "role": "auxiliary",
+      "split": null,
+      "sample_key": [],
+      "encoding": "utf-8-sig",
+      "delimiter": ",",
+      "columns": [
+        "sample_id",
+        "prediction"
+      ],
+      "rows": 15,
+      "samples": 0
+    },
+    {
+      "path": "test/submission_val_example.csv",
+      "role": "auxiliary",
+      "split": null,
+      "sample_key": [],
+      "encoding": "utf-8-sig",
+      "delimiter": ",",
+      "columns": [
+        "sample_id",
+        "prediction"
+      ],
+      "rows": 15,
+      "samples": 0
+    },
+    {
+      "path": "test/test.csv",
+      "role": "samples",
+      "split": "private_b",
+      "sample_key": [
+        "sample_id"
+      ],
+      "encoding": "utf-8-sig",
+      "delimiter": ",",
+      "columns": [
+        "sample_id",
+        "sepal_length_cm",
+        "sepal_width_cm",
+        "petal_length_cm",
+        "petal_width_cm"
+      ],
+      "rows": 15,
+      "samples": 15
+    },
+    {
+      "path": "test/val.csv",
+      "role": "samples",
+      "split": "public_a",
+      "sample_key": [
+        "sample_id"
+      ],
+      "encoding": "utf-8-sig",
+      "delimiter": ",",
+      "columns": [
+        "sample_id",
+        "sepal_length_cm",
+        "sepal_width_cm",
+        "petal_length_cm",
+        "petal_width_cm"
+      ],
+      "rows": 15,
+      "samples": 15
+    },
+    {
+      "path": "train/train.csv",
+      "role": "samples",
+      "split": "train",
+      "sample_key": [
+        "sample_id"
+      ],
+      "encoding": "utf-8-sig",
+      "delimiter": ",",
+      "columns": [
+        "sample_id",
+        "sepal_length_cm",
+        "sepal_width_cm",
+        "petal_length_cm",
+        "petal_width_cm",
+        "species"
+      ],
+      "rows": 90,
+      "samples": 90
+    },
+    {
+      "path": "train/validation.csv",
+      "role": "samples",
+      "split": "train",
+      "sample_key": [
+        "sample_id"
+      ],
+      "encoding": "utf-8-sig",
+      "delimiter": ",",
+      "columns": [
+        "sample_id",
+        "sepal_length_cm",
+        "sepal_width_cm",
+        "petal_length_cm",
+        "petal_width_cm",
+        "species"
+      ],
+      "rows": 30,
+      "samples": 30
+    }
+  ],
+  "summary": {
+    "train": 120,
+    "public_a": 15,
+    "private_b": 15,
+    "evaluation": 30,
+    "total": 150
+  }
+}

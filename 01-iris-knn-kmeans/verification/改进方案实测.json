@@ -1,0 +1,14 @@
+{
+  "baseline_cv_accuracy": 0.9442222222222222,
+  "improved_cv_accuracy": 0.9626666666666667,
+  "gain_pp": 1.8444444444444443,
+  "repeat_wins": 41,
+  "repeat_ties": 6,
+  "repeat_losses": 3,
+  "repeats": 50,
+  "baseline_validation_correct": 30,
+  "baseline_test_correct": 28,
+  "improved_validation_correct": 30,
+  "improved_test_correct": 30,
+  "accepted": false
+}

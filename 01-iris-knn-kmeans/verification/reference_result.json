@@ -1,0 +1,9 @@
+{
+  "source": "04_教师评测包\\reference.ipynb",
+  "verification_level": "local_jupyter_kernel",
+  "runtime_seconds": 21.985,
+  "code_cells_executed": 2,
+  "errors": [],
+  "platform_verified": false,
+  "target_image_verified": false
+}
