@@ -128,28 +128,36 @@
     "sha256": "09639ee318b60e42ef839aad909151f62da9574c64a36b99ecea032930d0bb0b"
   },
   "01-iris-knn-kmeans/lesson/README.md": {
-    "bytes": 2608,
-    "sha256": "7dbb48830450dd29ea5817c1ada0d3854db73519ec80c91af7d04608307d730c"
+    "bytes": 967,
+    "sha256": "0ff767725eec2eb146efff1031f3ea47473cde51f09a11a5905bbc113a52d05d"
   },
   "01-iris-knn-kmeans/lesson/专题01_KNN与KMeans.ipynb": {
-    "bytes": 47252,
-    "sha256": "1e98731c3971b9d1b5b1e405110ec1e384b30ca4d24c1507bcd1bce4069800d5"
+    "bytes": 56541,
+    "sha256": "debdd61c412528845ac429face68e3da0460475ee48e4d8e776b85350ffc4cee"
   },
   "01-iris-knn-kmeans/lesson/打开即读.html": {
-    "bytes": 189988,
-    "sha256": "f8e122f6569049bb3c6f751fec75097580c9c198d1eb4b8d6539a50913344fd1"
+    "bytes": 50010,
+    "sha256": "f47e6acfa07dcd67a91b2fe4d804fc0cc89fb0677cb56b3a559fbc3294c40663"
+  },
+  "01-iris-knn-kmeans/lesson/拓展实验_组合特征与改进.ipynb": {
+    "bytes": 13432,
+    "sha256": "df6f224995c6d30356d1755fe29cd7a2de8051f05f0c2950ef7457ab19a2a203"
   },
   "01-iris-knn-kmeans/lesson/数据与来源.md": {
     "bytes": 2415,
     "sha256": "f6ce00da58dd16fba20d45e93e7e488ee9d0194aa3425e0add26da8abb70f645"
   },
   "01-iris-knn-kmeans/lesson/阅读讲义.md": {
-    "bytes": 22584,
-    "sha256": "cee2f9b2c19e38aff9aaf707bedf3d1d72c1f0b58fea0ef448b9b32322c51d5f"
+    "bytes": 26456,
+    "sha256": "712017c1feb0e995aaf11b5d8dc3527892096da14e77d7b509504d0cf4f568e0"
   },
   "01-iris-knn-kmeans/README.md": {
-    "bytes": 4103,
-    "sha256": "76acc15329937901b417c66663592c2114ab13f8e431d3111eda50db43036c0d"
+    "bytes": 4871,
+    "sha256": "ae4c6a957ebb5e3c5b6ce7b7a1f29d56049f432a21f508fa3983fd38218f2205"
+  },
+  "01-iris-knn-kmeans/teacher/brain_gym_reference.ipynb": {
+    "bytes": 56393,
+    "sha256": "a9bc1925c2b9d86911d480a1905766d79b6ac626d186c7cddfe7862185b22475"
   },
   "01-iris-knn-kmeans/teacher/check_process.py": {
     "bytes": 2592,
@@ -170,6 +178,10 @@
   "01-iris-knn-kmeans/verification/baseline_score.json": {
     "bytes": 72,
     "sha256": "1c568a08d8adc88f71e27cb205a37f2f2b1fee6a865bc37f565c5d1312794dc9"
+  },
+  "01-iris-knn-kmeans/verification/brain_gym_v003.json": {
+    "bytes": 1035,
+    "sha256": "c34e4de2c09f645c8ccb31a6ef8ad5d17d4b7b815798f41460a934463eef0d2a"
   },
   "01-iris-knn-kmeans/verification/notebook_github_assets.json": {
     "bytes": 793,

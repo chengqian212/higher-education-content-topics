@@ -1,0 +1,50 @@
+{
+  "starter": {
+    "notebook_ran": true,
+    "incomplete_reported": true,
+    "no_final_submission": true
+  },
+  "completed_baseline": {
+    "notebook_ran": true,
+    "score": {
+      "correct": 28,
+      "total": 30,
+      "accuracy": 0.9333333333333333
+    },
+    "boards": {
+      "public_a": 0.9333333333333333,
+      "private_b": 0.9333333333333333
+    }
+  },
+  "completed_reference": {
+    "notebook_ran": true,
+    "score": {
+      "correct": 30,
+      "total": 30,
+      "accuracy": 1.0
+    },
+    "boards": {
+      "public_a": 1.0,
+      "private_b": 1.0
+    }
+  },
+  "extension": {
+    "notebook_ran": true,
+    "score": {
+      "correct": 30,
+      "total": 30,
+      "accuracy": 1.0
+    },
+    "boards": {
+      "public_a": 1.0,
+      "private_b": 1.0
+    }
+  },
+  "mutation_checks": {
+    "signed_cancellation": "rejected",
+    "sort_reverse": "rejected",
+    "ignore_votes": "rejected"
+  },
+  "pedagogy_validated_by_human": false,
+  "v003_remote_image_verified": false
+}
