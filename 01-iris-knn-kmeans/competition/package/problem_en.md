@@ -1,12 +1,12 @@
 # Let Neighbors Identify Flowers: An Iris Classification Classroom Exercise
 
-You receive iris records with known species. Each record contains sepal length, sepal width, petal length and petal width in centimeters. Predict the species of new flowers and explain the neighbors behind one prediction. This exercise accompanies an approximately 80-minute introduction to KNN and KMeans for students who know Python but have not studied machine learning.
+You receive iris records with known species. Each record contains sepal length, sepal width, petal length and petal width in centimeters. Predict the species of new flowers and explain the neighbors behind one prediction. This exercise accompanies a 76–86-minute KNN classification topic, including the follow-up competition for students who know Python but have not studied machine learning.
 
 ## Data and permitted information
 
 Public data consists of 90 training records in `train.csv` and 30 labeled validation records in `validation.csv`. The baseline fits its scaler and KNN on the 90 training records. Use validation data to compare settings. Do not use IDs as features, external data or externally obtained test species. Iris is public; this is a classroom exercise, not a claim that test answers cannot be looked up.
 
-The original 30 test records are divided into A and B, 15 records each, including five per species in each board. Inputs are `test/val.csv` and `test/test.csv`. The A-board val file is distinct from the public validation set. The original textbook split is retained rather than reshuffling all 150 records.
+The original 30 test records are divided into A and B, 15 records each, including five per species in each board. Inputs are `test/val.csv` and `test/test.csv`. The A-board val file is distinct from the public validation set. The existing A/B split is retained.
 
 Use only `sepal_length_cm`, `sepal_width_cm`, `petal_length_cm` and `petal_width_cm`. Valid species names are exactly `setosa`, `versicolor` and `virginica`. `sample_id` is the unique identifier used to match records.
 
@@ -18,7 +18,7 @@ In platform-run mode, submit a Notebook that creates `submission.zip` in its cur
 
 Match predictions by ID and calculate Accuracy separately for A and B: correct predictions divided by 15 required records, ranging from 0 to 1, higher is better. Row order does not affect scores. Missing or extra rows, duplicate or unknown IDs, invalid classes, empty values, wrong columns and invalid ZIP structures are rejected. With only 15 records per board, one error changes a score by approximately 6.67 percentage points; small ranking differences do not establish general model superiority. Submission limits, schedule and score visibility follow the actual competition configuration.
 
-KMeans is excluded from this leaderboard. Assignments, mean-center updates and squared-distance sums for the fixed 21-point example are checked separately in the lesson and instructor scripts. Do not compare cluster IDs directly with species codes as classification accuracy. Written explanations are learning records, without subjective argumentation points.
+You may reuse the lesson cross-validation code, extend it to compare candidate K values, select a configuration and generate predictions; rewriting cross-validation from scratch is not required.
 
 ## Resources and sources
 

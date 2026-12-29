@@ -15,7 +15,7 @@ def build():
     destination = dist / 'competition-upload-v002.zip'
     with tempfile.TemporaryDirectory(prefix='qidian-topic01-') as directory:
         package = Path(directory) / 'package'
-        shutil.copytree(ROOT / 'competition/package', package)
+        shutil.copytree(ROOT / 'competition/package', package, ignore=shutil.ignore_patterns('__pycache__', '*.pyc'))
         for name in ['train.csv', 'validation.csv']:
             shutil.copy2(ROOT / 'lesson/data' / name, package / 'train' / name)
         (package / 'train/public').mkdir(exist_ok=True)

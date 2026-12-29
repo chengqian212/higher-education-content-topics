@@ -1,37 +1,12 @@
 {
-  "assets": [
-    {
-      "asset": "knn.html",
-      "status": 200,
-      "bytes": 50853,
-      "local_hash_matches": true
-    },
-    {
-      "asset": "kmeans.html",
-      "status": 200,
-      "bytes": 11564,
-      "local_hash_matches": true
-    },
-    {
-      "asset": "figures/training.png",
-      "status": 200,
-      "bytes": 31213,
-      "local_hash_matches": true
-    },
-    {
-      "asset": "figures/toy_iterations.png",
-      "status": 200,
-      "bytes": 29378,
-      "local_hash_matches": true
-    },
-    {
-      "asset": "figures/clustering.png",
-      "status": 200,
-      "bytes": 49172,
-      "local_hash_matches": true
-    }
+  "repository": "chengqian212/higher-education-content-topics",
+  "branch": "main",
+  "current_lesson": "lesson/专题01_KNN.ipynb",
+  "current_assets": [
+    "lesson/public/knn.html",
+    "lesson/public/figures/training.png"
   ],
-  "notebook_html_cells_executed": 2,
-  "iframe_output_generated": true,
-  "browser_frontend_verified": false
+  "html_and_notebook_use_github_raw": true,
+  "network_required": true,
+  "browser_verified": false
 }

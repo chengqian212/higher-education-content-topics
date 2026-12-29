@@ -1,9 +1,9 @@
-# 从这里开始：先写通，再对照，再排错
+# 开头与KNN样板 v003：审读入口
 
-主线：专题01_KNN与KMeans.ipynb。先运行baseline.ipynb看完整结果，再写距离、选近邻、投票三个函数，通过自测后与工具库对照；再做两个排错任务及两处聚类计算。主Notebook本轮完成条件满足后才生成提交，空白练习不会被当作已完成。
+打开即读.html与专题01_KNN.ipynb为本次KNN独立样板，课内预计46分钟，后续竞赛30～40分钟，合计76～86分钟。算法部分不设独立B练习，实际应用中安排标准化和距离加权投票两个B任务。
 
-打开即读.html用于阅读和操作两项互动；Python实现必须在Notebook里编辑执行。默认数据参考图与Notebook互动从GitHub加载，需要联网；HTML互动保留本地public入口。
+HTML可以阅读、操作KNN互动和查看实际运行输出，不能执行Python。Notebook按顺序运行，四项测量数据放在data；HTML与Notebook的参考图片和KNN互动均通过GitHub Raw加载，需要联网；public保留素材源文件。
 
-拓展实验_组合特征与改进.ipynb为可选，不是第一次写KNN的必做内容。镜像与依赖见competition/package/requirements.txt（本地原学生包可用同目录requirements.txt）。
+普通版、调库版完整提供。标准化任务需完成fit_standardizer、transform_features并修正prepare_standardized，距离加权任务需完成student_vote；两者有独立测试与可展开的参考实现。未填写时明确显示未通过；正式基线独立使用StandardScaler，不代表标准化实操完成。后续竞赛可直接复用课内交叉验证代码，自行扩展多K比较、方案选择与预测提交，无需从头重写。
 
-当前为v003待人审读样板：代码测试只证明程序行为，不证明读者已理解，也不能替代真人试学。请保留自己的预测、错误及修改记录。
+旧课件快照保存在05_验收记录/开头与KNN样板_v003/改写前。原独立baseline.ipynb、拓展实验、旧分发ZIP保留。当前课件同步到GitHub资料目录，未上传或发布奇点课堂。
