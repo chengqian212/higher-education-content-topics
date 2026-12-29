@@ -128,16 +128,16 @@
     "sha256": "09639ee318b60e42ef839aad909151f62da9574c64a36b99ecea032930d0bb0b"
   },
   "01-iris-knn-kmeans/lesson/README.md": {
-    "bytes": 1229,
-    "sha256": "7cde3fcb714f0c2df5457fa31470ddc06aae287c2f6d16152702321f5dd8939a"
+    "bytes": 1336,
+    "sha256": "8127d17711bc342f2873ae7d180581c91c845a4ec7f9518cc0c4d32fbdbafc01"
   },
   "01-iris-knn-kmeans/lesson/专题01_KNN.ipynb": {
     "bytes": 67806,
-    "sha256": "4a3fc3e36df054745999d49a778cea51e1127ff295b19427564266cf22bfad8c"
+    "sha256": "deabcfa0009b69d7143a00acbf39fbf56c3103c3742b8242c417f89872333c75"
   },
   "01-iris-knn-kmeans/lesson/打开即读.html": {
-    "bytes": 74441,
-    "sha256": "8648b54bac0460ea5e04b5f760a63e95a607b179f52174adcbcc541a2139346f"
+    "bytes": 74475,
+    "sha256": "cd7501acede375fe259ffacbca9f620711e5a4e7005f18d14e8b2ddc7b91e855"
   },
   "01-iris-knn-kmeans/lesson/拓展实验_组合特征与改进.ipynb": {
     "bytes": 13432,
@@ -148,16 +148,16 @@
     "sha256": "b8c7b7d3e1d14d675de97b6b2d64d7b5be2a2513054134e7b8f216228b98a19b"
   },
   "01-iris-knn-kmeans/lesson/阅读讲义.md": {
-    "bytes": 38178,
-    "sha256": "006ebeb1f475527e5ffb5c5274daafbcb65e95a11e621e13d8a64e7542b842c2"
+    "bytes": 38185,
+    "sha256": "1f7ca150c8da5a253cc0a008bfc5e512d961c9ad182700d8b986905294c5ce0e"
   },
   "01-iris-knn-kmeans/README.md": {
-    "bytes": 3264,
-    "sha256": "9c6406ca6cac3089f4cd42fa5f8c4849c6006c92c4efad47a63f98ec8d12b19a"
+    "bytes": 3237,
+    "sha256": "f42fa7c5a0b722e87e93db4ef856e5a6fce8fd63c3a58536fb59fbb0ef0cf4e0"
   },
   "01-iris-knn-kmeans/teacher/brain_gym_reference.ipynb": {
     "bytes": 68073,
-    "sha256": "7919dbd37665a8bfc23d92ff4c826aa1ed2f01df12dc8b5c934eddf421ec7127"
+    "sha256": "a1b329873f3be68fb102c001cc292678d2328d83246e447d7340ef41b997f115"
   },
   "01-iris-knn-kmeans/teacher/check_process.py": {
     "bytes": 2592,
@@ -232,7 +232,7 @@
     "sha256": "704f7f51cc31ffa84eb1cd5d5effe2a583d67ba81d08b92ba20ef0bc9e9f9c58"
   },
   "README.md": {
-    "bytes": 1040,
-    "sha256": "f6c693f084fbdebe2d2d2a03ff897c4fbb091b9cbcb5f530330d83556eb9c0fa"
+    "bytes": 1115,
+    "sha256": "cc745c67a5885d3bbdee084af0109e5a4ffea29a268ddd6efadb0fd47c6fea76"
   }
 }

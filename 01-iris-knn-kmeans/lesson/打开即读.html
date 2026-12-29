@@ -1,9 +1,9 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Python 手搓 KNN 算法：用机器学习实现鸢尾花分类 · KNN样板</title><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#eef3f7;color:#203749;font:17px/1.85 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1000px;margin:0 auto;background:#fff;padding:40px 54px 70px}header{max-width:1000px;margin:auto;padding:20px 54px 0;background:#fff}.eyebrow{color:#38667b;font-size:14px;letter-spacing:.03em}.review{padding:10px 15px;border-left:4px solid #1a7890;background:#edf7fa;font-size:14px;margin-top:14px}nav{display:flex;gap:9px;flex-wrap:wrap;padding:16px 0 8px}nav a{font-size:14px;padding:4px 11px;background:#edf3f6;border-radius:20px;text-decoration:none}h1{font-size:33px;line-height:1.4;color:#16435a;margin:0 0 26px}h2{font-size:26px;line-height:1.45;color:#176c87;margin:46px 0 18px;border-top:1px solid #d9e5ec;padding-top:26px}h3{font-size:21px;color:#22546a;margin:30px 0 12px}p{margin:13px 0}a{color:#176e91}table{border-collapse:collapse;width:100%;font-size:15px;margin:18px 0}th,td{border:1px solid #d9e5ec;padding:9px 11px;text-align:left;vertical-align:top}th{background:#eef6fa}code{font-family:Consolas,monospace;background:#edf3f6;padding:2px 5px;font-size:.9em;border-radius:3px}pre{overflow:auto;background:#152e40;color:#e2edf5;padding:19px 21px;border-radius:9px;font:14px/1.65 Consolas,monospace;tab-size:4}pre code{background:none;padding:0;color:inherit;font-size:inherit}details{border:1px solid #d9e5ec;border-radius:8px;padding:12px 16px;margin:13px 0}summary{cursor:pointer;color:#226782}details div{padding-top:9px}img{max-width:100%;height:auto}iframe{width:100%;border:1px solid #d9e5ec;border-radius:10px;display:block;margin:16px 0}.code-label{font-size:13px;color:#5c7280;margin:20px 0 4px}.output{background:#f3f8fa;color:#274355;border-left:3px solid #8bbac8;border-radius:0}.result-label{font-size:13px;color:#5c7280}.callout{background:#f1f7fa;border-radius:7px;padding:12px 16px}.section{scroll-margin-top:20px}footer{max-width:1000px;margin:auto;padding:12px 54px 30px;font-size:13px;color:#5c7280}.table-wrap{overflow:auto}@media(max-width:700px){main{padding:25px 19px 45px}header{padding:16px 19px 0}h1{font-size:27px}h2{font-size:23px}pre{font-size:13px;padding:15px}table{font-size:13px}footer{padding:12px 19px 25px}}</style></head><body><header><div class="eyebrow">专题01 · KNN学习单元 · Python或编程基础即可</div><div class="review">阅读讲解、操作互动请使用本页；编辑和运行Python请打开专题01_KNN.ipynb。</div><nav><a href="#start">开始之前</a><a href="#neighbors">数据与分类原理</a><a href="#plain">Python手写KNN</a><a href="#library">调用现成分类器</a><a href="#application">动手实现标准化</a><a href="#practice">你的投票规则</a><a href="#finish">保存与回看</a></nav></header><main><section class="section" id="start"><h1>Python 手搓 KNN 算法：用机器学习实现鸢尾花分类</h1>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Python 手搓 KNN 算法：用机器学习实现鸢尾花分类 · KNN样板</title><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#eef3f7;color:#203749;font:17px/1.85 system-ui,"Microsoft YaHei",sans-serif}main{max-width:1000px;margin:0 auto;background:#fff;padding:40px 54px 70px}header{max-width:1000px;margin:auto;padding:20px 54px 0;background:#fff}.eyebrow{color:#38667b;font-size:14px;letter-spacing:.03em}.review{padding:10px 15px;border-left:4px solid #1a7890;background:#edf7fa;font-size:14px;margin-top:14px}nav{display:flex;gap:9px;flex-wrap:wrap;padding:16px 0 8px}nav a{font-size:14px;padding:4px 11px;background:#edf3f6;border-radius:20px;text-decoration:none}h1{font-size:33px;line-height:1.4;color:#16435a;margin:0 0 26px}h2{font-size:26px;line-height:1.45;color:#176c87;margin:46px 0 18px;border-top:1px solid #d9e5ec;padding-top:26px}h3{font-size:21px;color:#22546a;margin:30px 0 12px}p{margin:13px 0}a{color:#176e91}table{border-collapse:collapse;width:100%;font-size:15px;margin:18px 0}th,td{border:1px solid #d9e5ec;padding:9px 11px;text-align:left;vertical-align:top}th{background:#eef6fa}code{font-family:Consolas,monospace;background:#edf3f6;padding:2px 5px;font-size:.9em;border-radius:3px}pre{overflow:auto;background:#152e40;color:#e2edf5;padding:19px 21px;border-radius:9px;font:14px/1.65 Consolas,monospace;tab-size:4}pre code{background:none;padding:0;color:inherit;font-size:inherit}details{border:1px solid #d9e5ec;border-radius:8px;padding:12px 16px;margin:13px 0}summary{cursor:pointer;color:#226782}details div{padding-top:9px}img{max-width:100%;height:auto}iframe{width:100%;border:1px solid #d9e5ec;border-radius:10px;display:block;margin:16px 0}.code-label{font-size:13px;color:#5c7280;margin:20px 0 4px}.output{background:#f3f8fa;color:#274355;border-left:3px solid #8bbac8;border-radius:0}.result-label{font-size:13px;color:#5c7280}.callout{background:#f1f7fa;border-radius:7px;padding:12px 16px}.section{scroll-margin-top:20px}footer{max-width:1000px;margin:auto;padding:12px 54px 30px;font-size:13px;color:#5c7280}.table-wrap{overflow:auto}@media(max-width:700px){main{padding:25px 19px 45px}header{padding:16px 19px 0}h1{font-size:27px}h2{font-size:23px}pre{font-size:13px;padding:15px}table{font-size:13px}footer{padding:12px 19px 25px}}</style></head><body><header><div class="eyebrow">专题01 · KNN学习单元 · Python或编程基础即可</div><div class="review">本页是主Notebook的配套阅读预览；正式学习与实操请使用专题01_KNN.ipynb，直接在其中运行和修改代码。</div><nav><a href="#start">开始之前</a><a href="#neighbors">数据与分类原理</a><a href="#plain">Python手写KNN</a><a href="#library">调用现成分类器</a><a href="#application">动手实现标准化</a><a href="#practice">你的投票规则</a><a href="#finish">保存与回看</a></nav></header><main><section class="section" id="start"><h1>Python 手搓 KNN 算法：用机器学习实现鸢尾花分类</h1>
 <p>花圃里种着不同种类的鸢尾花。我们手中有一份测量记录，记下了每朵花的萼片长、萼片宽、花瓣长和花瓣宽，其中一部分还标注了花种。现在来解决一个问题：根据这些已知花种的记录，判断另一朵未知名称的花属于哪一类。</p>
 <p>这个问题会带你走进机器学习中的分类任务。我们用 KNN 学习怎样参考已知样本，预测新样本的类别。你会先用普通手写版从头实现算法，再学习直接调用Scikit-learn提供的分类器；在实际应用中，还会亲手修改关键逻辑，检查自己的实现，比较修改前后的效果。</p>
 <p>你只需要基本的 Python 或其他编程基础，所需写法都有说明和参考代码，可以随时回来查看。完成学习后，你将理解KNN怎样工作，能够着手解决简单的分类问题，并带走普通手写版、调库版和完整实验代码。你还会独立修改投票规则，尝试提升模型的分类效果，再用验证结果判断修改是否有效。</p>
 <p><strong>本节要完成的事：</strong> 看懂近邻投票，运行手写版，再学习调库版。在实际应用中先亲手实现标准化、修正验证数据的处理方式，再学习效果检查，最后完成距离加权投票。两次动手都提供提示、测试案例和可展开的参考代码，可以按自己的节奏回查。</p>
-<p><strong>怎么使用：</strong> HTML可以读讲解、查看代码并操作互动；编辑和运行Python请打开同目录的 <code>专题01_KNN.ipynb</code>，从头按顺序执行。两者的讲解和练习内容相同，HTML保留示例运行输出，Notebook需要运行后才能看到自己的结果与互动。示例与参考答案可展开查看。</p>
+<p><strong>怎么使用：</strong> 直接在本Notebook中按顺序阅读和运行代码，结果会显示在对应代码格下方。遇到动手练习，就在标出的函数或代码行中填写、修改，再运行查看检查结果。提示和参考实现可以展开查看；修改前面的函数后，记得重新运行该代码格和后续用到它的代码。</p>
 <p><strong>整体学习规划：预计76～86分钟。</strong> 其中，课内学习与两次动手练习约46分钟，后续课程竞赛约30～40分钟。下表包含阅读、运行代码、动手编写和检查结果的时间，你可以根据自己的基础调整节奏。</p>
 <table>
 <thead>
@@ -21,7 +21,7 @@
 </tr>
 <tr>
 <td>鸢尾花数据与KNN原理</td>
-<td>认识特征和标签，通过HTML互动观察距离、近邻和投票</td>
+<td>认识特征和标签，运行下方互动观察距离、近邻和投票</td>
 <td style="text-align: right;">5分钟</td>
 </tr>
 <tr>
@@ -102,7 +102,7 @@
 <p>假如在图上再放一朵没有花名的新花，你会参考哪些已知花？在某类点很集中的地方，通常容易判断；如果落在几类点交界处，就需要一套明确的规则。</p>
 <p><strong>KNN的规则是：</strong> 找到与新花特征距离最近的K朵已知花，统计它们的类别，把票数最多的一类作为预测。这里的“近邻”指测量数据接近，不是花实际种在什么位置。</p>
 <p>例如，K=5时，5个近邻中3朵是 <code>versicolor</code>、2朵是 <code>virginica</code>，就分别计3票和2票，预测为 <code>versicolor</code>。每朵已知花提供1票，这叫等票投票。</p>
-<p>下面的互动把这条规则拆成了可以逐步查看的操作。先在“查询花瓣长 / cm”和“查询花瓣宽 / cm”输入数值，或拖动空心查询点，放置一朵待判断的花。保持K=5，点击“下一步”看距离、排序、选近邻与投票；想直接看结果可点“完成全部”。再保持位置不变，把K改为1，重新运行，看看依据和结果有什么变化。进度滑条用于回看已执行步骤。</p>
+<p>先运行下面的代码格，互动页面会显示在输出区域。它把这条规则拆成了可以逐步查看的操作：在“查询花瓣长 / cm”和“查询花瓣宽 / cm”输入数值，或拖动空心查询点，放置一朵待判断的花。保持K=5，点击“下一步”看距离、排序、选近邻与投票；想直接看结果可点“完成全部”。再保持位置不变，把K改为1，看看依据和结果有什么变化。进度滑条用于回看已执行步骤。</p>
 <p><strong>先猜再点：</strong> 换到两类点交界的位置时，你预计哪一类会得票最多？结果相同也没关系，试着指出支持它的近邻。</p></section><iframe title="KNN近邻投票互动" height="1050" sandbox="allow-scripts" srcdoc="&lt;!doctype html&gt;&lt;html lang=&quot;zh-CN&quot;&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;body&gt;&lt;p id=&quot;status&quot;&gt;正在从GitHub加载KNN互动……&lt;/p&gt;&lt;script&gt;fetch(&quot;https://raw.githubusercontent.com/chengqian212/higher-education-content-topics/main/01-iris-knn-kmeans/lesson/public/knn.html&quot;).then(function(response){if(!response.ok)throw new Error(response.status);return response.text();}).then(function(page){document.open();document.write(page);document.close();}).catch(function(){document.getElementById(&quot;status&quot;).textContent=&quot;互动加载失败，请检查网络能否访问GitHub Raw后刷新页面。&quot;;});&lt;/script&gt;&lt;/body&gt;&lt;/html&gt;"></iframe><section class="section" id="plain"><h2>2. 用普通Python从头实现KNN分类</h2>
 <p>刚才我们在互动里看过了怎样找近邻、数票。接下来用Python写出这个过程，分别学习普通版和调库版：<strong>普通版</strong>带你从数据和函数开始，从头实现一个KNN分类程序，弄清距离、排序和投票怎样产生预测；<strong>调库版</strong>直接调用Scikit-learn中已经实现的KNN分类器。实际使用时，你可以直接调用这个分类器，省去重复编写算法的工作。</p>
 <p>我们先学普通版，再学调库版，两版使用同一组示例数据。理解算法怎样工作、库函数怎样调用以后，下一部分的实际应用主要使用调库版。两版的完整代码都可以展开查看，各约7分钟，可以随时回来查阅。</p>
@@ -526,7 +526,7 @@ else:
 </tr>
 </tbody>
 </table>
-<p>这段基线暂未做交叉验证，第4.6节会单独加入。现在从本Notebook所在目录启动内核，运行紧接下面的“正式基线”代码格；<code>data</code>目录与Notebook放在一起，后续输出保存到 <code>outputs/knn_sample</code>。</p></section><p class="code-label">Python代码 · 在Notebook中运行</p><pre><code># 运行标准化、K=5和等票投票的基线，查看公开验证集的预测效果。
+<p>这段基线暂未做交叉验证，第4.6节会单独加入。直接运行下面的“正式基线”代码格即可；代码从配套的 <code>data</code> 文件夹读取数据，后续输出保存到 <code>outputs/knn_sample</code>。</p></section><p class="code-label">Python代码 · 在Notebook中运行</p><pre><code># 运行标准化、K=5和等票投票的基线，查看公开验证集的预测效果。
 from pathlib import Path
 import json
 import zipfile
@@ -761,7 +761,7 @@ print(&quot;交叉验证总正确率：&quot;, baseline_cv.correct.sum() / basel
 <h3>5.1 选择权重公式，实现加权投票函数</h3>
 <p>为了先写通，可以从下面两种规则选一种：<code>1 / 距离</code>，或者 <code>1 / 距离**2</code>。前者对应 <code>POWER=1</code>，后者对应 <code>POWER=2</code>；后者更强调最近的样本，但也可能更容易受局部异常影响，不能保证更好。</p>
 <p>统一约定两个边界，方便核对：若存在距离正好为0的近邻，只让这些零距离样本等票投票；累计票数并列时，按类别名称排序取靠前者。代码应能处理任意类别名称，不把A、B或某个花种写死。</p>
-<p>请在Notebook的 <code>student_vote</code> 中完成：识别零距离；逐项算权重；按类别累计；返回最高权重类别。可以查看提示，不要求记住语法。<code>return None</code>是待填写标记。</p>
+<p>请在下面的 <code>student_vote</code> 函数中完成：识别零距离；逐项算权重；按类别累计；返回最高权重类别。可以查看提示，不要求记住语法。<code>return None</code>是待填写标记。</p>
 <p><strong>写完后直接运行这个单元，就会显示检查结果。</strong> 单元下半部分的检查代码已经提供，不需要修改：它会检查普通加权、相同距离、零距离、多个零距离并列，以及调换输入顺序后的结果，共10项。未通过时看表格中的用例名称和输出，修改自己的函数，再运行同一个单元；全部通过后再进入效果对照。</p></section><p class="code-label">你的编辑位置：填写函数后，在Notebook中运行本单元即可查看检查结果</p><pre><code># 请补写距离加权投票函数，运行本单元即可查看10项检查结果。
 POWER = 1  # 可选1或2，与自己采用的权重公式一致
 
@@ -907,7 +907,7 @@ def student_vote(distances, labels):
 
 <p>先用提示完成自己的代码。遇到困难时，可展开参考实现，找出遗漏的处理逻辑，再回到自己的函数修正。参考代码采用POWER=1；若你选择POWER=2，应按自己声明的公式检查。</p></section><section><h3>5.2 调用你写的函数，与等票基线比较正确率</h3>
 <p>通过实现检查以后，接下来使用<strong>你在第5.1节写的 <code>student_vote</code>函数</strong>生成加权预测，再与等票基线逐折比较。下面调用中的最后一个参数 <code>student_vote</code>，就是你前面定义的函数。</p>
-<p>在同一个Notebook内核中运行第5.1节单元，函数定义和自动检查就会一起完成。全部通过后，运行本节对照单元即可，不用另存文件或重新导入。若修改过函数，先重新运行第5.1节单元确认检查通过，再运行对照，保证用的是修改后的版本。</p>
+<p>运行第5.1节的代码格，函数定义和自动检查就会一起完成。全部通过后，接着运行下面的对照代码即可，不用另存文件或重新导入。若修改过函数，先重新运行第5.1节代码格确认检查通过，再运行对照，保证用的是修改后的版本。</p>
 <p>辅助函数 <code>predict_with_vote</code>已经完整提供：它先对查询数据做标准化，再取得近邻的距离和已知类别，最后逐条调用你的投票函数得到预测。你只需运行它及下方的对照代码。若前面的函数还未通过检查，本节会提示先修正。</p>
 <p>为了让成绩变化对应这次改动，两种投票使用相同的K=5、同一组折划分、相同的折内标准化和近邻，只替换最后的投票规则。工具会保留各折结果，供你查看哪些折改善、哪些折持平或下降。</p>
 <p>比如同样30条检查记录，一种规则预测对24条，另一种对27条，这次检查就支持后一种更准确。这只是说明方法的例子，不是本课实测。真实结果看你下面运行的表格；相同或下降也要保留。改变权重没有普遍最优保证，不能从一次结果推断所有新花都会更好。</p>
@@ -992,7 +992,7 @@ comparison.to_csv(OUT / &quot;vote_comparison.csv&quot;, index=False)
   </tbody>
 </table>
 </div></div><section><h3>5.3 记录对照结果，选择最终投票方式</h3>
-<p>完成对照后，先决定保留哪种规则，再把依据留在结果旁边。请在Notebook下面的记录中填写一句话：采用什么权重、哪个例子帮助你检查实现、真实对照是更好还是相同／更差。以后回看这份代码时，这句话能让你知道当时为什么作出选择。</p>
+<p>完成对照后，先决定保留哪种规则，再把依据留在结果旁边。请修改下面代码格中的文字，记录采用什么权重、哪个例子帮助你检查实现、真实对照是更好还是相同／更差。以后回看这份代码时，就能知道当时为什么作出选择。</p>
 <p>默认规则是：实现检查通过且相同交叉验证下更好，才采用你的加权方案；否则保留原基线。这个规则只比较本节的投票方式，K始终是5。测试答案不参与决定。</p>
 <details><summary>查看默认参考实现的真实对照结果（距离倒数，POWER=1）</summary><div><table>
 <thead>
