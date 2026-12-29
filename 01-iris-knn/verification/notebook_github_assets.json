@@ -6,7 +6,9 @@
     "lesson/public/knn.html",
     "lesson/public/figures/training.png"
   ],
-  "html_and_notebook_use_github_raw": true,
+  "image_loading": "GitHub Raw",
+  "interactive_url": "https://chengqian212.github.io/higher-education-content-topics/01-iris-knn/lesson/public/knn.html",
+  "requires_python_execution": false,
   "network_required": true,
   "browser_verified": false
 }
