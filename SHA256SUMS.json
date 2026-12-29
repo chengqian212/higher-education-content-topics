@@ -132,12 +132,12 @@
     "sha256": "8127d17711bc342f2873ae7d180581c91c845a4ec7f9518cc0c4d32fbdbafc01"
   },
   "01-iris-knn-kmeans/lesson/专题01_KNN.ipynb": {
-    "bytes": 67806,
-    "sha256": "deabcfa0009b69d7143a00acbf39fbf56c3103c3742b8242c417f89872333c75"
+    "bytes": 67807,
+    "sha256": "818c73602744a72084c28cdd96955fb377f7f72097aa9136afcbd7fe0fa6a96c"
   },
   "01-iris-knn-kmeans/lesson/打开即读.html": {
-    "bytes": 74475,
-    "sha256": "cd7501acede375fe259ffacbca9f620711e5a4e7005f18d14e8b2ddc7b91e855"
+    "bytes": 74476,
+    "sha256": "339e5dbbea33db4ab44ba837ec8856e078db1af64336d79b53fa175eb98f38e3"
   },
   "01-iris-knn-kmeans/lesson/拓展实验_组合特征与改进.ipynb": {
     "bytes": 13432,
@@ -148,16 +148,16 @@
     "sha256": "b8c7b7d3e1d14d675de97b6b2d64d7b5be2a2513054134e7b8f216228b98a19b"
   },
   "01-iris-knn-kmeans/lesson/阅读讲义.md": {
-    "bytes": 38185,
-    "sha256": "1f7ca150c8da5a253cc0a008bfc5e512d961c9ad182700d8b986905294c5ce0e"
+    "bytes": 38186,
+    "sha256": "68445f8a9d51b749ca548b5aa1f0dbf6d7d2b23ae5d7a2ef2c0293d3bfa4cd01"
   },
   "01-iris-knn-kmeans/README.md": {
     "bytes": 3237,
     "sha256": "f42fa7c5a0b722e87e93db4ef856e5a6fce8fd63c3a58536fb59fbb0ef0cf4e0"
   },
   "01-iris-knn-kmeans/teacher/brain_gym_reference.ipynb": {
-    "bytes": 68073,
-    "sha256": "a1b329873f3be68fb102c001cc292678d2328d83246e447d7340ef41b997f115"
+    "bytes": 68074,
+    "sha256": "0d3cb1a6bef2271fde097be6a966884c8ce490ebd15277c553273cd6f2f2b770"
   },
   "01-iris-knn-kmeans/teacher/check_process.py": {
     "bytes": 2592,
