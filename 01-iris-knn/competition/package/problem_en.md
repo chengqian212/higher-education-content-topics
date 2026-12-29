@@ -1,4 +1,4 @@
-# Let Neighbors Identify Flowers: An Iris Classification Classroom Exercise
+# KNN Iris Classification Challenge
 
 You receive iris records with known species. Each record contains sepal length, sepal width, petal length and petal width in centimeters. Predict the species of new flowers and explain the neighbors behind one prediction. This exercise accompanies a 76–86-minute KNN classification topic, including the follow-up competition for students who know Python but have not studied machine learning.
 

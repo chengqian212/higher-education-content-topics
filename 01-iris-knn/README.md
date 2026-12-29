@@ -12,11 +12,13 @@
 | teacher/brain_gym_reference.ipynb | 当前课堂完成示例；包含两个练习的参考代码，工作目录为lesson |
 | lesson/拓展实验_组合特征与改进.ipynb | 唯一保留的LDA组合特征扩展；重复的teacher/reference.ipynb已移除 |
 | teacher/check_process.py | 保留的旧聚类过程核对工具，不属于当前KNN课件 |
-| competition | 既有v002分类竞赛模板、评分程序和平台参考 |
+| competition | KNN鸢尾花分类挑战：题面、v002分类基线、评分程序和平台参考 |
 | verification/brain_gym_v003.json | 当前课件本地运行与练习检查摘要 |
 | verification中的v002与稳定性文件 | 历史改进实验记录，不表示当前课件或赛事已完成远端验收 |
 
 ## 学习与竞赛
+
+后续竞赛名称：**KNN鸢尾花分类挑战**（KNN Iris Classification Challenge）。
 
 课内B1要求学生编写标准化函数并修正验证数据的处理调用；B2要求实现距离加权投票，运行填写函数的同一个单元即可查看10项检查结果。参考实现用于对照，不要求直接复制答案。
 
