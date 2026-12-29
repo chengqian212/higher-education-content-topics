@@ -2,7 +2,7 @@
 
 高校内容选题 · 奇点课堂资源
 
-当前专题：[Python手搓KNN算法：用机器学习实现鸢尾花分类](01-iris-knn-kmeans/README.md)。主课件已调整为KNN独立版本，包含标准化与距离加权投票两个实际应用练习。
+当前专题：[Python手搓KNN算法：用机器学习实现鸢尾花分类](01-iris-knn/README.md)。主课件已调整为KNN独立版本，包含标准化与距离加权投票两个实际应用练习。
 
 学生主课件为lesson/专题01_KNN.ipynb，直接在其中阅读、运行和修改代码；lesson/打开即读.html仅为配套阅读预览。教师完成示例在teacher/brain_gym_reference.ipynb。课内约46分钟，后续课程竞赛约30～40分钟。图片和互动使用GitHub Raw链接。
 
