@@ -10,7 +10,7 @@
 | lesson/data、lesson/public | 数据与GitHub素材的唯一来源；旧聚类素材未用于当前主课件 |
 | lesson/baseline.ipynb | 独立本地分类基线；从lesson目录运行 |
 | teacher/brain_gym_reference.ipynb | 当前课堂完成示例；包含两个练习的参考代码，工作目录为lesson |
-| lesson/拓展实验_组合特征与改进.ipynb、teacher/reference.ipynb | 保留的LDA组合特征扩展与独立分类参考，不是当前课堂练习的默认答案 |
+| lesson/拓展实验_组合特征与改进.ipynb | 唯一保留的LDA组合特征扩展；重复的teacher/reference.ipynb已移除 |
 | teacher/check_process.py | 保留的旧聚类过程核对工具，不属于当前KNN课件 |
 | competition | 既有v002分类竞赛模板、评分程序和平台参考 |
 | verification/brain_gym_v003.json | 当前课件本地运行与练习检查摘要 |
@@ -19,6 +19,8 @@
 ## 学习与竞赛
 
 课内B1要求学生编写标准化函数并修正验证数据的处理调用；B2要求实现距离加权投票，运行填写函数的同一个单元即可查看10项检查结果。参考实现用于对照，不要求直接复制答案。
+
+主Notebook与HTML的讲解和练习内容相同。HTML保留示例运行输出，Notebook初始不带输出，需按顺序运行后查看自己的结果与互动；两者的显示差异不表示课程版本不同。
 
 后续竞赛可复用课内交叉验证代码，自行完成多K比较、方案选择与预测提交，无需从头重写。正式基线维持标准化、K=5和等票投票，未为演示改进而削弱。
 

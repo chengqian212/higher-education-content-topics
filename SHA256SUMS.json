@@ -80,8 +80,8 @@
     "sha256": "e2e317607232f70adc59dac4ab1b0f5122276b0682bc262ea54790279e76fbf7"
   },
   "01-iris-knn-kmeans/lesson/baseline.ipynb": {
-    "bytes": 4376,
-    "sha256": "07fecff0c99e02ddbf4840975ed488ec37ffaf5b240bd9eade614e7140dd0efc"
+    "bytes": 4350,
+    "sha256": "c531c015ebf45cdb7960c0059b1c1c51d588ebdfc591f841722f62d955c22022"
   },
   "01-iris-knn-kmeans/lesson/data/assessment_splits.csv": {
     "bytes": 287,
@@ -132,12 +132,12 @@
     "sha256": "7cde3fcb714f0c2df5457fa31470ddc06aae287c2f6d16152702321f5dd8939a"
   },
   "01-iris-knn-kmeans/lesson/专题01_KNN.ipynb": {
-    "bytes": 67674,
-    "sha256": "dc4c43f0e16c1b27b92ae96e4adaec914f6ac7e94aff0282a5db08615a9098c9"
+    "bytes": 67806,
+    "sha256": "4a3fc3e36df054745999d49a778cea51e1127ff295b19427564266cf22bfad8c"
   },
   "01-iris-knn-kmeans/lesson/打开即读.html": {
-    "bytes": 74309,
-    "sha256": "d1dad06ab4e388dc7d9f001d784b183dfdeccd135c1b19b9b279c40ccd8f1538"
+    "bytes": 74441,
+    "sha256": "8648b54bac0460ea5e04b5f760a63e95a607b179f52174adcbcc541a2139346f"
   },
   "01-iris-knn-kmeans/lesson/拓展实验_组合特征与改进.ipynb": {
     "bytes": 13432,
@@ -148,24 +148,20 @@
     "sha256": "b8c7b7d3e1d14d675de97b6b2d64d7b5be2a2513054134e7b8f216228b98a19b"
   },
   "01-iris-knn-kmeans/lesson/阅读讲义.md": {
-    "bytes": 38046,
-    "sha256": "9d796e2d1c13bbaa699aa30535f7f7b8549528153afcb69b36261451e7bb3837"
+    "bytes": 38178,
+    "sha256": "006ebeb1f475527e5ffb5c5274daafbcb65e95a11e621e13d8a64e7542b842c2"
   },
   "01-iris-knn-kmeans/README.md": {
-    "bytes": 3083,
-    "sha256": "8f16543c46fcb90db1dab895dd9ee9ada92e854fade2db5097cd01a25be17d3e"
+    "bytes": 3264,
+    "sha256": "9c6406ca6cac3089f4cd42fa5f8c4849c6006c92c4efad47a63f98ec8d12b19a"
   },
   "01-iris-knn-kmeans/teacher/brain_gym_reference.ipynb": {
-    "bytes": 67941,
-    "sha256": "099c1ec15adb02c0efbc45338f9a4ff5ad28931bf0aee22228530e6495daaa0f"
+    "bytes": 68073,
+    "sha256": "7919dbd37665a8bfc23d92ff4c826aa1ed2f01df12dc8b5c934eddf421ec7127"
   },
   "01-iris-knn-kmeans/teacher/check_process.py": {
     "bytes": 2592,
     "sha256": "00c771ad18e2faa4f4f71dd9e4ce335a75d191f76b619247fb742ac8633fcd64"
-  },
-  "01-iris-knn-kmeans/teacher/reference.ipynb": {
-    "bytes": 5737,
-    "sha256": "0bca356a0bb161835e7fa4127b81980367c4cb7e12e123af5fc2771c0e865333"
   },
   "01-iris-knn-kmeans/teacher/test_labels.csv": {
     "bytes": 509,
