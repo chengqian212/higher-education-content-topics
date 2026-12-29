@@ -20,13 +20,13 @@
 
 课内B1要求学生编写标准化函数并修正验证数据的处理调用；B2要求实现距离加权投票，运行填写函数的同一个单元即可查看10项检查结果。参考实现用于对照，不要求直接复制答案。
 
-学生直接在主Notebook中按顺序学习、运行和修改代码；互动以GitHub Pages网页直接嵌入，无需运行Python，算法代码运行后的结果显示在对应代码格下方。HTML仅供预览相同内容，不需要在学习过程中另行切换。
+学生直接在主Notebook中按顺序学习、运行和修改代码；互动使用原始HTML（raw）单元直接显示GitHub Pages网页，无需运行Python，算法代码运行后的结果显示在对应代码格下方。HTML仅供预览相同内容，不需要在学习过程中另行切换。
 
 后续竞赛可复用课内交叉验证代码，自行完成多K比较、方案选择与预测提交，无需从头重写。正式基线维持标准化、K=5和等票投票，未为演示改进而削弱。
 
 ## 素材链接
 
-参考图片使用本仓库lesson/public下的GitHub Raw链接；互动使用GitHub Pages地址https://chengqian212.github.io/higher-education-content-topics/01-iris-knn/lesson/public/knn.html，直接嵌入Notebook的说明单元与HTML预览，无需运行Python加载代码。需要联网，Notebook阅读环境须支持iframe；GitHub自身的静态Notebook预览可能过滤iframe，可使用页面下方的独立互动链接。
+参考图片使用本仓库lesson/public下的GitHub Raw链接；互动使用GitHub Pages地址https://chengqian212.github.io/higher-education-content-topics/01-iris-knn/lesson/public/knn.html，在奇点课堂中使用format=text/html、raw_mimetype=text/html的raw单元直接展示；已实测正文Markdown会过滤iframe、预保存text/html输出仅显示普通文本，因此不采用这两种导入形式。HTML预览使用同一个网页链接直接显示，无需运行Python加载代码。需要联网，GitHub自身的Notebook静态预览不代表奇点课堂显示效果。
 
 ## 生成平台资料包
 
@@ -38,4 +38,4 @@ python competition/private/test_metrics.py --answer-path competition/package/met
 
 提交ZIP只包含submission_val.csv与submission_test.csv，均为sample_id,prediction两列，对应A/B各15条。平台模板、评分契约和历史参考配置保持v002；当前课件不是新增的赛事远端验收结果。v002历史LDA参考成绩与当前课堂加权练习的成绩须分别阅读，不能混用。
 
-本次只同步GitHub资料，未上传、更新或发布奇点课堂。仓库按所有者要求公开，教师参考和评分标签也公开；学生使用lesson，实际评测的答案需在平台按角色配置。
+当前课件已按用户授权导入奇点课堂当前草稿小节，验证了互动直接显示与按钮操作；未发布课程或竞赛，尚未进行平台算法内核运行验收。仓库按所有者要求公开，教师参考和评分标签也公开；学生使用lesson，实际评测的答案需在平台按角色配置。

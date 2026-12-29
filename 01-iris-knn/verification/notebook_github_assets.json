@@ -10,5 +10,7 @@
   "interactive_url": "https://chengqian212.github.io/higher-education-content-topics/01-iris-knn/lesson/public/knn.html",
   "requires_python_execution": false,
   "network_required": true,
+  "notebook_cell_type": "raw",
+  "qidian_direct_display_verified": true,
   "browser_verified": false
 }

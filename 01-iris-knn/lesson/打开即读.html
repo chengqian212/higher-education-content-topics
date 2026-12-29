@@ -103,9 +103,7 @@
 <p><strong>KNN的规则是：</strong> 找到与新花特征距离最近的K朵已知花，统计它们的类别，把票数最多的一类作为预测。这里的“近邻”指测量数据接近，不是花实际种在什么位置。</p>
 <p>例如，K=5时，5个近邻中3朵是 <code>versicolor</code>、2朵是 <code>virginica</code>，就分别计3票和2票，预测为 <code>versicolor</code>。每朵已知花提供1票，这叫等票投票。</p>
 <p>下面的互动可以直接操作，不需要运行代码。它把这条规则拆成了可以逐步查看的操作：在“查询花瓣长 / cm”和“查询花瓣宽 / cm”输入数值，或拖动空心查询点，放置一朵待判断的花。保持K=5，点击“下一步”看距离、排序、选近邻与投票；想直接看结果可点“完成全部”。再保持位置不变，把K改为1，看看依据和结果有什么变化。进度滑条用于回看已执行步骤。</p>
-<p><strong>先猜再点：</strong> 换到两类点交界的位置时，你预计哪一类会得票最多？结果相同也没关系，试着指出支持它的近邻。</p></section><section><iframe title="KNN近邻投票互动" src="https://chengqian212.github.io/higher-education-content-topics/01-iris-knn/lesson/public/knn.html" width="100%" height="1050" sandbox="allow-scripts" style="border:1px solid #d6e4ec;border-radius:12px"></iframe>
-
-<p><a href="https://chengqian212.github.io/higher-education-content-topics/01-iris-knn/lesson/public/knn.html">单独打开互动页面</a></p></section><section class="section" id="plain"><h2>2. 用普通Python从头实现KNN分类</h2>
+<p><strong>先猜再点：</strong> 换到两类点交界的位置时，你预计哪一类会得票最多？结果相同也没关系，试着指出支持它的近邻。</p></section><iframe title="KNN近邻投票互动" src="https://chengqian212.github.io/higher-education-content-topics/01-iris-knn/lesson/public/knn.html" width="100%" height="1050" sandbox="allow-scripts" style="border:1px solid #d6e4ec;border-radius:12px"></iframe><section class="section" id="plain"><h2>2. 用普通Python从头实现KNN分类</h2>
 <p>刚才我们在互动里看过了怎样找近邻、数票。接下来用Python写出这个过程，分别学习普通版和调库版：<strong>普通版</strong>带你从数据和函数开始，从头实现一个KNN分类程序，弄清距离、排序和投票怎样产生预测；<strong>调库版</strong>直接调用Scikit-learn中已经实现的KNN分类器。实际使用时，你可以直接调用这个分类器，省去重复编写算法的工作。</p>
 <p>我们先学普通版，再学调库版，两版使用同一组示例数据。理解算法怎样工作、库函数怎样调用以后，下一部分的实际应用主要使用调库版。两版的完整代码都可以展开查看，各约7分钟，可以随时回来查阅。</p>
 <p>先从普通版开始。为了能逐条核对距离和票数，下面只使用6条示例记录，每朵花取花瓣长、花瓣宽两项测量。这一段先把算法写清楚；如何划分数据、处理不同特征的数值范围，放到实际应用时再讲。</p>
@@ -1084,4 +1082,4 @@ print(&quot;已保存预测与ZIP；当前方法：&quot;, settings[&quot;method
 </ol>
 <h3>后续竞赛：复用课内代码，完成多K比较与预测提交</h3>
 <p>竞赛会从固定K=5的Baseline开始。你可以直接复制、修改本节的交叉验证代码，不需要脱离参考代码从头重写。你要完成的改动是：让模型接受不同的K值，用同一组折划分比较候选K，汇总结果并按明确规则选择方案，最后重新训练、生成并检查提交文件。请保留每折结果与选择依据；权重改动也可以作为选做路线。这部分在后续竞赛中完成，课内尚未完成多K选择。</p>
-<p>测试成绩不能用来反复挑设置，是否提分要有真实对照。当前公开鸢尾花材料适合练习与复现，不把已经公开的答案当成新的保密盲测。</p></section></main><footer>算法实现与公平对照分别检查。参考图和Notebook互动来源为公开GitHub素材；当前课件已完成本地运行核对，尚未进行平台端验证。</footer></body></html>
+<p>测试成绩不能用来反复挑设置，是否提分要有真实对照。当前公开鸢尾花材料适合练习与复现，不把已经公开的答案当成新的保密盲测。</p></section></main><footer>算法实现与公平对照分别检查。参考图和Notebook互动来源为公开GitHub素材；互动已在奇点课堂草稿小节验证直接显示与操作；算法代码已完成本地运行核对，课程未发布。</footer></body></html>

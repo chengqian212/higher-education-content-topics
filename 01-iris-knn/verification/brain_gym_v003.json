@@ -15,7 +15,9 @@
   "wrong_validation_refit_detected": true,
   "reference_power1_and_power2_checks_passed": true,
   "verification": "local_jupyter_kernel",
-  "interactive_browser_verified": false,
+  "interactive_browser_verified": true,
+  "qidian_interactive_verified": true,
+  "platform_algorithm_execution_verified": false,
   "platform_verified": false,
   "published": false,
   "学生运行": {

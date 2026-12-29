@@ -132,16 +132,16 @@
     "sha256": "09639ee318b60e42ef839aad909151f62da9574c64a36b99ecea032930d0bb0b"
   },
   "01-iris-knn/lesson/README.md": {
-    "bytes": 1423,
-    "sha256": "1f631a580ef81a0571f3e5b7876af1e5eac024cd56cfbc404f7aa3251a243b8c"
+    "bytes": 1532,
+    "sha256": "4e909794e136a3abf8616eb1f98d681f990b4597199783b934f748c2bc64dd17"
   },
   "01-iris-knn/lesson/专题01_KNN.ipynb": {
-    "bytes": 66836,
-    "sha256": "16af331d8429a23b3a51480ac1ad62ece59b94ff7a686cc68d24a9ea4593dae9"
+    "bytes": 66788,
+    "sha256": "d3b0cd199143156ce9139de06555eb1300dda6f0b171a4f8a67c3c2ff10652a7"
   },
   "01-iris-knn/lesson/打开即读.html": {
-    "bytes": 74112,
-    "sha256": "4918f5e58198120b72fe5e51ea27f151577a160ad44cfef585637e8071fe939f"
+    "bytes": 74000,
+    "sha256": "aedc0d4b6ab69063b8161837f685623d4382236a135535cacb9345fbff7cdecd"
   },
   "01-iris-knn/lesson/拓展实验_组合特征与改进.ipynb": {
     "bytes": 13432,
@@ -152,16 +152,16 @@
     "sha256": "a4eb6ea2ddc67eebc378c6de758b3cbb2fd725026842c45e28c3c4f5fe8297ac"
   },
   "01-iris-knn/lesson/阅读讲义.md": {
-    "bytes": 38608,
-    "sha256": "d353c2554af471fc8c4b631d0d6aa8d6360eaa8d169bc031dbfe4fd4aa2f8e1e"
+    "bytes": 38479,
+    "sha256": "a40bda259f0291739787e99182189ea789826c7a7e4244ca7ef37bfb6d9cbe62"
   },
   "01-iris-knn/README.md": {
-    "bytes": 3543,
-    "sha256": "37e1e8ca5397f1c9a9e2db3a970319856f4cec14b9cd67cbe048cece93b040d7"
+    "bytes": 3838,
+    "sha256": "e7fe6583244bdf4977afa5cc2731241b0b43701ed92cd330d16615d86ec5974e"
   },
   "01-iris-knn/teacher/brain_gym_reference.ipynb": {
-    "bytes": 67103,
-    "sha256": "5c8100bc1a609d68caeb16bf1b09389d6714e89bfd72a45ae0d1e51a962656e2"
+    "bytes": 67056,
+    "sha256": "ec3228be84a2dedba5bdd6c74ff30745456e7830421a81d9bcea69c29c8b6d39"
   },
   "01-iris-knn/teacher/check_process.py": {
     "bytes": 2592,
@@ -180,12 +180,12 @@
     "sha256": "1c568a08d8adc88f71e27cb205a37f2f2b1fee6a865bc37f565c5d1312794dc9"
   },
   "01-iris-knn/verification/brain_gym_v003.json": {
-    "bytes": 1243,
-    "sha256": "ab0d46f37a21270f3af862c68ff1f1593066de4d2a556a2c8caf76abc542e97f"
+    "bytes": 1333,
+    "sha256": "f10eda7ed17d4354aec48b50c98f0fe2dee2160c360e923cb7bb66c5970df419"
   },
   "01-iris-knn/verification/notebook_github_assets.json": {
-    "bytes": 496,
-    "sha256": "785d3dd5c1e506a54251fe8fef353dcd1eb0f332daa4b34a5738b68341b01315"
+    "bytes": 571,
+    "sha256": "bdf00fb2caf354394cea025560980654061033f3b25c6c523c18b9aeb9804837"
   },
   "01-iris-knn/verification/reference_result.json": {
     "bytes": 246,
@@ -236,7 +236,7 @@
     "sha256": "704f7f51cc31ffa84eb1cd5d5effe2a583d67ba81d08b92ba20ef0bc9e9f9c58"
   },
   "README.md": {
-    "bytes": 1159,
-    "sha256": "e5aecfdc4e2d71257fad67a105c4a76edc7e3767f064fe7f8300b8e8ae81479d"
+    "bytes": 1198,
+    "sha256": "8f40777e08aa0c0b1102807ec1d369414dc4d6bbef16e211cdb85ced85e11490"
   }
 }
